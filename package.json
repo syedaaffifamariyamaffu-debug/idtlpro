@@ -1,0 +1,8 @@
+{
+  "name": "bluedesk-cyber-cafe-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first cyber café management system built with HTML, CSS and vanilla JavaScript.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
